@@ -108,9 +108,3 @@ shuttle.clearBody();
 ```javascript
 mixpanel.track("", shuttle.get());
 ```
-
-디버깅을 위해 `toString` 메소드를 사용할 수 있습니다.
-
-```javascript
-NSLog(@"%@",[shuttle toString]);
-```
