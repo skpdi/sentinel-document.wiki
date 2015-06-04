@@ -1,6 +1,6 @@
 # Sentinel Shuttle
 
-Shuttle 은 로그의 포맷을 담당합니다. 정의된 로그의 설계도 대로, 기록해야 하는 컬럼을 Setter 메소드를 이용해서 편리하게 남길 수 있습니다.
+Shuttle 은 로그의 포맷을 담당합니다. 정의된 로그의 설계도 대로, 기록해야 하는 컬럼을 Setter 메소드를 이용해서 편리하게 남길 수 있습니다. Shuttle 은 [센티넬 홈페이지](http://sentinel.skplanet.co.kr:8080/) 에서 다운받을 수 있습니다.
 
 Shuttle 은 포맷을 담당하고, 이 것을 전송하기 위해서는 Rake 를 사용해야 합니다. Rake 관련해서는 [Rake API Document](https://github.com/skpdi/rake-document/wiki) 를 참조해주세요.
 
@@ -41,9 +41,13 @@ rake.track(shuttle.toJSONObject());
 logger.debug(shuttle.toString());
 ```
 
+<br/>
+
 ### Objective-C
 
 Shuttle 파일을 프로젝트에 포함하고 다음처럼 사용할 수 있습니다.
+
+<br/>
 
 ### Javascript
 
