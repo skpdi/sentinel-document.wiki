@@ -51,4 +51,4 @@ Shuttle 파일을 프로젝트에 포함하고 다음처럼 사용할 수 있습
 
 ### Javascript
 
-Shuttle 파일을 <script> 를 이용해서 로드 한 뒤에 다음처럼 사용할 수 있습니다.
+Shuttle 파일을 \<script\> 를 이용해서 로드 한 뒤에 다음처럼 사용할 수 있습니다.
