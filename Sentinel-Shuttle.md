@@ -29,7 +29,9 @@ shuttle.setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", "Hana SK","M
 shuttle.clearBody();
 ```
 
-**Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다.
+<br/>
+
+**Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다. ([Rake-Android API](https://github.com/skpdi/rake-document/wiki/1.-Rake-Android) 참고)
 
 ```java
 rake.track(shuttle.toJSONObject());
@@ -67,7 +69,9 @@ SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
 [shuttle clearBody];
 ```
 
-**Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다.
+<br/>
+
+**Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다. ([Rake-iPhone API](https://github.com/skpdi/rake-document/wiki/2.-Rake-iPhone) 참고)
 
 ```objective-c
 [rake track:[shuttle toNSDictionary]];
@@ -103,7 +107,9 @@ shuttle.setBodyOf_event_purchase__event_purchase("event_name","purchase_id", pur
 shuttle.clearBody();
 ```
 
-**Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다.
+<br/>
+
+**Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다. ([Rake-Web API](https://github.com/skpdi/rake-document/wiki/3.-Rake-Web) 참고)
 
 ```javascript
 mixpanel.track("", shuttle.get());
