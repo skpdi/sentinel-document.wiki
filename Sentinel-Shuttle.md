@@ -47,8 +47,70 @@ logger.debug(shuttle.toString());
 
 Shuttle 파일을 프로젝트에 포함하고 다음처럼 사용할 수 있습니다.
 
+```objective-c
+// 생성
+SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
+
+// 필드(컬럼) 값 세팅
+// 기록해야 하는 컬럼과 같은 이름을 가진 setter 메소드를 이용할 수 있습니다.
+// 예를 들어 `page_id` 값을 기록해야 한다면 `page_id` 메소드를 이용하면 됩니다. 
+[shuttle page_id:@"/main/card/list"];
+[shuttle action_id:@"tap.my_card"];
+
+// 그러나 위 방법보다는 setBodyOf 메소드를 이용하는 것을 권장합니다.
+// 위 처럼 사용할 경우, 실수로 메소드 호출을 누락할 수 있기 때문입니다.
+// setBodyOf 메소드는 필요한 컬럼들을 모두 파라미터로 넘겨야 하기 때문에, 실수로 누락할 일이 없습니다.
+// setBodyOf 메소드를 이용하면, page_id, action_id 는 자동으로 기록됩니다.
+[shuttle setBodyOf_allcoupon_brand_brandcoupon__list_tap_coupon_with_brand_id:@"123123"];
+
+// clearBody 메소드를 이용해서, 값을 비울 수 있습니다.
+[shuttle clearBody];
+```
+
+**Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다.
+
+```objective-c
+[rake track:[shuttle toNSDictionary]];
+```
+
+디버깅을 위해 `toString` 메소드를 사용할 수 있습니다.
+
+```objective-c
+NSLog(@"%@",[shuttle toString]);
+```
 <br/>
 
 ### Javascript
 
 Shuttle 파일을 \<script\> 를 이용해서 로드 한 뒤에 다음처럼 사용할 수 있습니다.
+
+```javascript
+// 생성
+var shuttle = new SampleSentinelShuttle();
+
+// 필드(컬럼) 값 세팅
+// 기록해야 하는 컬럼과 같은 이름을 가진 setter 메소드를 이용할 수 있습니다.
+// 예를 들어 `page_id` 값을 기록해야 한다면 `page_id` 메소드를 이용하면 됩니다. 
+shuttle.setPage_id("new page").setAction_id("hello action");
+
+// 그러나 위 방법보다는 setBodyOf 메소드를 이용하는 것을 권장합니다.
+// 위 처럼 사용할 경우, 실수로 메소드 호출을 누락할 수 있기 때문입니다.
+// setBodyOf 메소드는 필요한 컬럼들을 모두 파라미터로 넘겨야 하기 때문에, 실수로 누락할 일이 없습니다.
+// setBodyOf 메소드를 이용하면, page_id, action_id 는 자동으로 기록됩니다.
+shuttle.setBodyOf_event_purchase__event_purchase("event_name","purchase_id", purchase_amount);
+
+// clearBody 메소드를 이용해서, 값을 비울 수 있습니다.
+shuttle.clearBody();
+```
+
+**Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다.
+
+```javascript
+mixpanel.track("", shuttle.get());
+```
+
+디버깅을 위해 `toString` 메소드를 사용할 수 있습니다.
+
+```javascript
+NSLog(@"%@",[shuttle toString]);
+```
