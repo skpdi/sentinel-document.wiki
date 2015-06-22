@@ -10,8 +10,6 @@ Shuttle 은 포맷을 담당하고, 이 것을 전송하기 위해서는 Rake �
 
 ## Usage
 
-### Server
-
 ### Java (Client)
 
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다. 
