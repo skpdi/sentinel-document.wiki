@@ -4,13 +4,22 @@ Shuttle 은 로그의 포맷을 담당합니다. 정의된 로그의 설계도 �
 
 Shuttle 은 포맷을 담당하고, 이 것을 전송하기 위해서는 Rake 를 사용해야 합니다. Rake 관련해서는 [Rake API Document](https://github.com/skpdi/rake-document/wiki) 를 참조해주세요.
 
+**주의사항** 
+
+이 문서는 Client 용 Shuttle 의 사용법을 다룹니다. Server 용 셔틀은 의존성도 있으며, 사용법도 다릅니다. DI 팀에 문의해주세요.
+
 ## Usage
 
-### Java
+### Server
+
+### Java (Client)
 
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다. 
 
 ```java
+// 주의사항: 이 코드는 클라이언트 셔틀의 사용법을 다룹니다. 
+// 서버용 셔틀은 toJSONObject() 가 아니라 toString() 을 호출해주세요. toJsonString() 이 아닙니다!
+
 // 생성
 SampleSentinelShuttle shuttle = new SampleSentinelShuttle();
 
@@ -45,11 +54,13 @@ logger.debug(shuttle.toString());
 
 <br/>
 
-### Objective-C
+### Objective-C (Client)
 
 Shuttle 파일을 프로젝트에 포함하고 다음처럼 사용할 수 있습니다.
 
 ```objective-c
+// 주의사항: 이 코드는 클라이언트 셔틀의 사용법을 다룹니다. 
+
 // 생성
 SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
 
@@ -73,7 +84,7 @@ SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
 
 **Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다. ([Rake-iPhone API](https://github.com/skpdi/rake-document/wiki/2.-Rake-iPhone) 참고)
 
-```objective-c
+```objective-c (Client)
 [rake track:[shuttle toNSDictionary]];
 ```
 
@@ -89,6 +100,8 @@ NSLog(@"%@",[shuttle toString]);
 Shuttle 파일을 \<script\> 를 이용해서 로드 한 뒤에 다음처럼 사용할 수 있습니다.
 
 ```javascript
+// 주의사항: 이 코드는 클라이언트 셔틀의 사용법을 다룹니다. 
+
 // 생성
 var shuttle = new SampleSentinelShuttle();
 
