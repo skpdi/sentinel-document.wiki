@@ -6,7 +6,7 @@ Shuttle 은 포맷을 담당하고, 이 것을 전송하기 위해서는 Rake �
 
 **주의사항** 
 
-이 문서는 Client 용 Shuttle 의 사용법을 다룹니다. Server 용 셔틀은 의존성도 있으며, 사용법도 다릅니다. DI 팀에 문의해주세요.
+이 문서는 Client 용 Shuttle 의 사용법을 다룹니다. Server 용 Shuttle 은 의존성도 있으며, 사용법도 다릅니다. DI 팀에 문의해주세요.
 
 ## Usage
 
