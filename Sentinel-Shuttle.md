@@ -29,8 +29,11 @@ shuttle.page_id("/main/card/list").action_id("tap.my_card").card_num("2012-3XXX-
 // 그러나 위 방법보다는 setBodyOf 메소드를 이용하는 것을 권장합니다.
 // 위 처럼 사용할 경우, 실수로 메소드 호출을 누락할 수 있기 때문입니다.
 // setBodyOf 메소드는 필요한 컬럼들을 모두 파라미터로 넘겨야 하기 때문에, 실수로 누락할 일이 없습니다.
-// setBodyOf 메소드를 이용하면, page_id, action_id 는 자동으로 기록됩니다.  이외의 Header 값은 직접 체이닝해서 사용해야 합니다.
+// setBodyOf 메소드를 이용하면, page_id, action_id 는 자동으로 기록됩니다. 이외의 Header 값은 체이닝해서 사용해야 합니다.
 shuttle.setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", null /* 값을 기록하고 싶지 않은 경우 */,"MM/YY");
+
+// session_id 헤더 값을 기록하고, 나머지 Body 값을 setBodyOf 메소드를 이용해서 기록하는 경우
+shuttle.session_id("AF0EF").setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", null ,"MM/YY");
 
 // clearBody 메소드를 이용해서, 값을 비울 수 있습니다.
 shuttle.clearBody();
