@@ -12,6 +12,12 @@ Shuttle 은 포맷을 담당하고, 전송을 위해서는 Rake 를 사용해야
 
 ### Java (Client)
 
+Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시** 제외해야 합니다. 
+
+```
+-keep class com.skplanet.pdp.sentinel.shuttle.** { *; }
+```
+
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다. 
 
 ```java
