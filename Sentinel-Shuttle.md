@@ -4,9 +4,10 @@ Shuttle 은 로그의 포맷을 담당합니다. 정의된 로그의 설계도 �
 
 Shuttle 은 포맷을 담당하고, 전송을 위해서는 Rake 를 사용해야 합니다. Rake 관련해서는 [Rake API Document](https://github.com/skpdi/rake-document/wiki) 를 참조해주세요.
 
-**주의사항** 
+## 주의사항 - Client Shuttle 과 Server Shuttle 차이
 
-이 문서는 Client 용 Shuttle 의 사용법을 다룹니다. Server 용 Shuttle 은 의존성도 있으며, 사용법도 다릅니다. DI 팀에 문의해주세요.
+- Client 용 Shuttle 은 Android, iOS, Javascript 버전을 지원하며, 의존성이 없습니다.
+- Server 용 Shuttle 은 Java 버전만 제공합니다. 의존성도 있으며, Shuttle.toString 을 사용해서 로깅합니다. (*toJSONObject* 가 아닙니다)
 
 ## Schema Type, Shuttle Type Map
 
