@@ -8,6 +8,23 @@ Shuttle 은 포맷을 담당하고, 전송을 위해서는 Rake 를 사용해야
 
 이 문서는 Client 용 Shuttle 의 사용법을 다룹니다. Server 용 Shuttle 은 의존성도 있으며, 사용법도 다릅니다. DI 팀에 문의해주세요.
 
+## Schema Type, Shuttle Type Map
+
+| Header / Body | Schema Type (= Hive Table Type) | Java Type (괄호 안은 기본값) | Javascript | Objective-C | Note |
+| ------------- | ------------------------------- | ------------------------- | ---------- | ----------- | ---- |
+| Header / Body | string                          | String (*null*) | var | NSString* (*nil*) | |
+| Header / Body | int                             | Long (*null*) | var | NSNumber* (*nil*) | |
+| Header / Body | float                           | Double (*null*) | var | NSNumber* (*nil*) | |
+| Header Only   | fixed string(n)                 | String (*null*) | var | NSString* (*nil*) | |
+| Body Only     | list<int>                       | List<Long> (*new ArrayList<Long>*) | var | NSMutableArray* (*nil*) | |
+| Body Only     | list<float>                     | List<Double> (*new ArrayList<Double>*) | var | NSMutableArray* (*nil*) | |
+| Body Only     | list<string>                    | List<String> (*new ArrayList<String>*) | var | NSMutableArray* (*nil*) | |
+| Body Only     | map<int>                        | Map<String, Long> (*new LinkedHashMap<String, Long>*) | var | NSMutableDictionary* (*nil*) | |
+| Body Only     | map<float>                      | Map<String, Double> (*new LinkedHashMap<String, Double>*) | var | NSMutableDictionary (*nil*) | |
+| Body Only     | map<string>                     | Map<String, String> (*new LinkedHashMap<String, String>*) | var | NSMutableDictionary* (*nil*) | |
+| Body Only     | json                            | JSONObject (*null*) | var | NSString* (*nil*) | 암호화 및 검증 지원 불가 |
+
+
 ## Usage
 
 ### Java (Client)
