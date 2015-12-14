@@ -27,7 +27,7 @@ Shuttle 은 포맷을 담당하고, 전송을 위해서는 Rake 를 사용해야
 
 ## Usage
 
-### Java (Client Only, Server 용 설명은 사내위키 참조)
+### Java (Client, Server)
 
 #### 난독화 관련
 
@@ -41,14 +41,14 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 
 #### null, 빈 문자열(Empty String) 관련
 
-| Header / Body |  INPUT: null / empty string | OUTPUT | note |
-| ------------- | --------------------------- | ------ | ---- |
-| Header | `null` | `""` | 헤더에서는 빈값을 `""` 로 표현하기 때문에 (*TSV* 포맷) `null` 을 입력해도 `""` 로 입력 (추후 `JSONObject.NULL` 로 변경예정) |
-| Header | `""` | `""` | |
+| Header / Body |  INPUT: null / empty string | STORAGE | OUTPUT | note |
+| ------------- | --------------------------- | ------- | -------| ---- |
+| Header | `null` | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 (추후 `JSONObject.NULL` 로 변경예정) |
+| Header | `""` | HDFS (최종단계) | `\t` | *TSV* 포맷으로 로그를 저장하므로 최종단계에서는 `""` 가 `\t` (탭문자) 로 변환  |
 | Body | `null` | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 (추후 `JSONObject.NULL` 로 변경예정) |
 | Body | `""` | `""` | |
 
-정리하면, 셔틀에 **빈 값** 을 표현하기 위해 `null` 값을 이용할 수 있으나, *Header* (*TSV*) 와 *Body* (*JSON*) 에서 **빈 값이 다르게 표현되기 때문에** 알고 사용하시면 됩니다.
+정리하면, 셔틀에 **빈 값** 을 표현하기 위해 `null` 값을 이용할 수 있으나, *Header* (*TSV*) 와 *Body* (*JSON*) 에서 **빈 값이 다르게 표현되고**, 저장된 위치 (Kafka 또는 HDFS) 에 따라 다르니 알고 사용하시면 됩니다.
 
 <br/>
 
@@ -56,7 +56,7 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다. 
 
 ```java
-// 주의사항: 이 코드는 클라이언트 셔틀의 사용법을 다룹니다. 
+// 주의사항:
 // 서버용 셔틀은 toJSONObject() 가 아니라 toString() 을 호출해주세요. toJsonString() 이 아닙니다!
 
 // 생성
