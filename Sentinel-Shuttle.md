@@ -9,7 +9,7 @@ Shuttle 은 포맷을 담당하고, 전송을 위해서는 Rake 를 사용해야
 - Client 용 Shuttle 은 Android, iOS, Javascript 버전을 지원하며, 의존성이 없습니다.
 - Server 용 Shuttle 은 Java 버전만 제공합니다. 의존성도 있으며, Shuttle.toString 을 사용해서 로깅합니다. (*toJSONObject* 가 아닙니다)
 
-## Schema Type, Shuttle Type Map
+## Schema Type - Shuttle Type
 
 | Header / Body | Schema Type (= Hive Table Type) | Java Type (괄호 안은 기본값) | Javascript | Objective-C | Note |
 | ------------- | ------------------------------- | ------------------------- | ---------- | ----------- | ---- |
@@ -25,10 +25,11 @@ Shuttle 은 포맷을 담당하고, 전송을 위해서는 Rake 를 사용해야
 | Body Only     | map<string>                     | Map<String, String> (*new LinkedHashMap<String, String>*) | var | NSMutableDictionary* (*nil*) | |
 | Body Only     | json                            | JSONObject (*null*) | var | NSString* (*nil*) | 암호화 및 검증 지원 불가 |
 
-
 ## Usage
 
-### Java (Client)
+### Java (Client Only, Server 용 설명은 사내위키 참조)
+
+#### 난독화 관련
 
 Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시** 제외해야 합니다. 
 
@@ -36,6 +37,17 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 -keep class com.skplanet.pdp.sentinel.shuttle.** { *; }
 ```
 
+#### 빈값, 널값, 빈문자열 관련
+
+| Header / Body | Schema Type (= Hive Table Type) | Java Type (괄호 안은 기본값) | Javascript | Objective-C | Note |
+| ------------- | ------------------------------- | ------------------------- | ---------- | ----------- | ---- |
+| Header / Body | string                          | String (*null*) | var | NSString* (*nil*) | |
+| Header / Body | int                             | Long (*null*) | var | NSNumber* (*nil*) | |
+| Header / Body | float                           | Double (*null*) | var | NSNumber* (*nil*) | |
+| Header Only   | fixed string(n)                 | String (*null*) | var | NSString* (*nil*) | |
+| Body
+
+#### 사용법
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다. 
 
 ```java
@@ -79,7 +91,7 @@ logger.debug(shuttle.toString());
 
 <br/>
 
-### Objective-C (Client)
+### Objective-C (Client Only)
 
 Shuttle 파일을 프로젝트에 포함하고 다음처럼 사용할 수 있습니다.
 
@@ -120,7 +132,7 @@ NSLog(@"%@",[shuttle toString]);
 ```
 <br/>
 
-### Javascript
+### Javascript (Client Only)
 
 Shuttle 파일을 \<script\> 를 이용해서 로드 한 뒤에 다음처럼 사용할 수 있습니다.
 
