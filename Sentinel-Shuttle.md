@@ -37,14 +37,20 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 -keep class com.skplanet.pdp.sentinel.shuttle.** { *; }
 ```
 
+<br/>
+
 #### null, 빈 문자열(Empty String) 관련
 
 | Header / Body |  INPUT: null / empty string | OUTPUT | note |
 | ------------- | --------------------------- | ------ | ---- |
-| Header | `null` | `""` | 헤더에서는 빈값을 `""` 로 표현하기 때문에 (*TSV* 포맷) `null` 을 입력해도 `""` 로 입력 |
+| Header | `null` | `""` | 헤더에서는 빈값을 `""` 로 표현하기 때문에 (*TSV* 포맷) `null` 을 입력해도 `""` 로 입력 (추후 `JSONObject.NULL` 로 변경예정) |
 | Header | `""` | `""` | |
-| Body | `null` | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 (추후 `JSONObject.NULL` 로 변경 |
+| Body | `null` | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 (추후 `JSONObject.NULL` 로 변경예정) |
 | Body | `""` | `""` | |
+
+정리하면, 셔틀에 **빈 값** 을 표현하기 위해 `null` 값을 이용할 수 있으나, *Header* (*TSV*) 와 *Body* (*JSON*) 에서 **빈 값이 다르게 표현되기 때문에** 알고 사용하시면 됩니다.
+
+<br/>
 
 #### 사용법
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다. 
