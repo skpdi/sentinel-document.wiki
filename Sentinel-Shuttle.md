@@ -41,7 +41,7 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 
 #### default value (기본값), null, 빈 문자열(Empty String) 관련
 
-| Header / Body |  INPUT: none (default value) / `null` / `""` (empty string) | STORAGE: Kafka, HDFS | OUTPUT | note |
+| Header / Body |  INPUT: none / `null` / `""` (empty string) | STORAGE: Kafka, HDFS | OUTPUT | note |
 | ------------- | --------------------------- | ------- | -------| ---- |
 | Header | none (default value, 아무것도 입력하지 않은 경우) | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 (추후 `JSONObject.NULL` 로 변경예정) |
 | Header | `null` | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 (추후 `JSONObject.NULL` 로 변경예정) |
