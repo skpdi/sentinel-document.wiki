@@ -41,12 +41,14 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 
 #### null, 빈 문자열(Empty String) 관련
 
-| Header / Body |  INPUT: null / empty string | STORAGE | OUTPUT | note |
+| Header / Body |  INPUT: none (default value) / `null` / `""` (empty string) | STORAGE: Kafka, HDFS | OUTPUT | note |
 | ------------- | --------------------------- | ------- | -------| ---- |
+| Header | none | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 (추후 `JSONObject.NULL` 로 변경예정) |
 | Header | `null` | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 (추후 `JSONObject.NULL` 로 변경예정) |
-| Header | `""` | HDFS (최종단계) | `\t` | *TSV* 포맷으로 로그를 저장하므로 최종단계에서는 `""` 가 `\t` (탭문자) 로 변환  |
-| Body | `null` | Kafka, HDFS | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 (추후 `JSONObject.NULL` 로 변경예정) |
-| Body | `""` | Kafka, HDFS | `""` | |
+| Header | `""` | Kafka (중간단계) | `""` | *TSV* 포맷으로 로그를 저장하므로 최종단계에서는 `""` 가 `\t` (탭문자) 로 변환  |
+| Header | ALL | HDFS (최종단계) | `\t` | *TSV* 포맷으로 로그를 저장하므로 최종단계에서는 `""` 가 `\t` (탭문자) 로 변환  |
+| Body | `null` | ALL | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 (추후 `JSONObject.NULL` 로 변경예정) |
+| Body | `""` | ALL | `""` | |
 
 정리하면, 셔틀에 **빈 값** 을 표현하기 위해 `null` 값을 이용할 수 있으나, *Header* (*TSV*) 와 *Body* (*JSON*) 에서 **빈 값이 다르게 표현되고**, 저장된 위치 (Kafka 또는 HDFS) 에 따라 다르니 알고 사용하시면 됩니다.
 
