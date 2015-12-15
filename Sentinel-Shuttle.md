@@ -77,9 +77,6 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다. 
 
 ```java
-// 서버용 셔틀은 `toJSONObject()` 가 아니라 `toString()` 을 호출해주세요. 
-// 서버용 셔틀 위키 - http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456
-
 // 생성
 SampleSentinelShuttle shuttle = new SampleSentinelShuttle();
 
@@ -100,6 +97,9 @@ shuttle.session_id("AF0EF").setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX
 **Rake** 에 값을 기록한 Shuttle 을 넘겨주려면 다음처럼 사용합니다. ([Rake-Android API](https://github.com/skpdi/rake-document/wiki/1.-Rake-Android) 참고)
 
 ```java
+// 서버용 셔틀은 `toJSONObject()` 가 아니라 `toString()` 을 호출해주세요. 
+// 서버용 셔틀 위키 - http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456
+
 rake.track(shuttle.toJSONObject());
 ```
 
