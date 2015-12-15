@@ -25,6 +25,19 @@ Shuttle 은 포맷을 담당하고, 전송을 위해서는 Rake 를 사용해야
 | Body Only     | map<string>                     | Map<String, String> (*new LinkedHashMap<String, String>*) | var | NSMutableDictionary* (*nil*) | |
 | Body Only     | json                            | JSONObject (*null*) | var | NSString* (*nil*) | 암호화 및 검증 지원 불가 |
 
+<br/>
+
+> Body 컬럼의 타입으로 JSON 타입을 사용하는 경우 다음과 같은 문제가 발생할 수 있습니다. 
+> Body가 1depth 이기 때문에, 이 경우 2 depth 이상이 됩니다.)
+> json 의 depth가 2 이상인 값에 대해 암호화를 지원하지 않습니다.
+> Json 의 depth가 2 이상인 값에 대해 검증을 지원하지 않습니다.
+
+> 위 사항에 대해서 고려하시고 사용하셔야 하며, 로그 암호화나 검증 문제는 DAS/DA 와 상의하셔야 합니다.
+ 
+> 참고로 여러 depth의 json 값도 Hive의 get_json_object() 함수를 이용해 추출이 가능합니다.
+
+<br/>
+
 ## Usage
 
 ### Java (Client, Server)
