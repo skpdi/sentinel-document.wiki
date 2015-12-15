@@ -43,7 +43,7 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 
 | Header / Body |  INPUT: none (default value) / `null` / `""` (empty string) | STORAGE: Kafka, HDFS | OUTPUT | note |
 | ------------- | --------------------------- | ------- | -------| ---- |
-| Header | none | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 (추후 `JSONObject.NULL` 로 변경예정) |
+| Header | none (default value, 아무것도 입력하지 않은 경우) | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 (추후 `JSONObject.NULL` 로 변경예정) |
 | Header | `null` | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 (추후 `JSONObject.NULL` 로 변경예정) |
 | Header | `""` | Kafka (중간단계) | `""` | *TSV* 포맷으로 로그를 저장하므로 최종단계에서는 `""` 가 `\t` (탭문자) 로 변환  |
 | Header | ALL | HDFS (최종단계) | `\t` | *TSV* 포맷으로 로그를 저장하므로 최종단계에서는 `""` 가 `\t` (탭문자) 로 변환  |
