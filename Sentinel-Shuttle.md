@@ -58,8 +58,8 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다. 
 
 ```java
-// 주의사항:
-// 서버용 셔틀은 toJSONObject() 가 아니라 toString() 을 호출해주세요. toJsonString() 이 아닙니다!
+// 서버용 셔틀은 `toJSONObject()` 가 아니라 `toString()` 을 호출해주세요. 
+// 서버용 셔틀 위키 - http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456
 
 // 생성
 SampleSentinelShuttle shuttle = new SampleSentinelShuttle();
