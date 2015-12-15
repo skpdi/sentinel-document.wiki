@@ -55,19 +55,19 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 
 #### default value (기본값), null, 빈 문자열(Empty String) 관련
 
-| Header / Body | Client / Server Shuttle |  INPUT: none / `null` / `""` | STORAGE: Kafka, HDFS | OUTPUT | note |
-| ------------- | ----------------------- | --------------------------- | ------- | -------| ---- |
-| Header | Client | none (default value, 아무것도 입력하지 않은 경우) | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 (추후 `JSONObject.NULL` 로 변경예정. `JSONObject.NULL` 로 빈값을 표현하게 되면, Client 셔틀로 전송된 로그는 `""` 를 최종단계에서 `''` 빈 문자 로 저장) |
-| Header | Client | `null` | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 추후 `JSONObject.NULL` 로 변경예정. `JSONObject.NULL` 로 빈값을 표현하게 되면, Client 셔틀로 전송된 로그는 `""` 를 최종단계에서 `''` 빈 문자 로 저장) |
-| Header | Server | `null` | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 |
-| Header | Server | none (default value, 아무것도 입력하지 않은 경우) | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 |
-| Header | Header | `""`  (empty string) | Kafka (중간단계) | `""` | |
-| Header | Header | ALL | HDFS (최종단계) | `''` | *TSV* 포맷으로 로그를 저장하므로 중간단계의 `""` 가 `''` (빈 문자, 값이 없음)  |
-| Body | Client | none | ALL | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 (추후 `JSONObject.NULL` 로 변경예정) |
-| Body | Client | `null` | ALL | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 (추후 `JSONObject.NULL` 로 변경예정) |
-| Body | Server | none | ALL | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 |
-| Body | Server | `null` | ALL | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 |
-| Body | ALL | `""` | ALL | `""` | |
+| Field: Header / Body | Shuttle: Client / Server |  INPUT: none / `null` / `""` | STORAGE: Kafka, HDFS | OUTPUT | note | migration |
+| -------------------- | ------------------------ | ---------------------------- | -------------------- | -------| ----- | ----- |
+| Header | Client | none (default value, 아무것도 입력하지 않은 경우) | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 | 추후 `JSONObject.NULL` 로 변경예정. `JSONObject.NULL` 로 빈값을 표현하게 되면, Client 셔틀로 전송된 로그는 `""` 를 HDFS 에서 *TSV* 로 저장할 때 `''` 빈 문자로 변경됨 |
+| Header | Client | `null` | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 | 추후 `JSONObject.NULL` 로 변경예정. `JSONObject.NULL` 로 빈값을 표현하게 되면, Client 셔틀로 전송된 로그는 `""` 를 HDFS 에서 *TSV* 로 저장할 때 `''` 빈 문자로 변경됨 |
+| Header | Server | `null` | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 | |
+| Header | Server | none (default value, 아무것도 입력하지 않은 경우) | Kafka (중간단계) | `""` | 빈값을 `""` 로 표현 | |
+| Header | Header | `""`  (empty string) | Kafka (중간단계) | `""` | | |
+| Header | Header | ALL | HDFS (최종단계) | `''` | *TSV* 포맷으로 로그를 저장하므로 중간단계의 `""` 가 `''` (빈 문자, 값이 없음) | |
+| Body | Client | none | ALL | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 | 추후 `JSONObject.NULL` 로 변경예정 |
+| Body | Client | `null` | ALL | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 | 추후 `JSONObject.NULL` 로 변경예정 |
+| Body | Server | none | ALL | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 | |
+| Body | Server | `null` | ALL | 키 삭제 | 바디에서는 빈 값을 표현하기 위해 해당 키를 삭제 | |
+| Body | ALL | `""` | ALL | `""` | | |
 
 정리하면, 셔틀에 **빈 값** 을 표현하기 위해 `null` 값을 이용할 수 있으나, *Header* (*TSV*) 와 *Body* (*JSON*) 에서 **빈 값이 다르게 표현되고**, 저장된 위치 (Kafka 또는 HDFS) 에 따라 다르니 알고 사용하시면 됩니다.
 
