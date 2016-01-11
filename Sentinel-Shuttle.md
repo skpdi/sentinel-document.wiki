@@ -17,12 +17,12 @@ Shuttle 은 포맷을 담당하고, 전송을 위해서는 Rake 를 사용해야
 | Header / Body | int                             | Long (*null*) | var | NSNumber* (*nil*) | |
 | Header / Body | float                           | Double (*null*) | var | NSNumber* (*nil*) | |
 | Header Only   | fixed string(n)                 | String (*null*) | var | NSString* (*nil*) | |
-| Body Only     | list<int>                       | List<Long> (*new ArrayList<Long>*) | var | NSMutableArray* (*nil*) | |
-| Body Only     | list<float>                     | List<Double> (*new ArrayList<Double>*) | var | NSMutableArray* (*nil*) | |
-| Body Only     | list<string>                    | List<String> (*new ArrayList<String>*) | var | NSMutableArray* (*nil*) | |
-| Body Only     | map<int>                        | Map<String, Long> (*new LinkedHashMap<String, Long>*) | var | NSMutableDictionary* (*nil*) | |
-| Body Only     | map<float>                      | Map<String, Double> (*new LinkedHashMap<String, Double>*) | var | NSMutableDictionary (*nil*) | |
-| Body Only     | map<string>                     | Map<String, String> (*new LinkedHashMap<String, String>*) | var | NSMutableDictionary* (*nil*) | |
+| Body Only     | list\<int\>                     | List\<Long\> (*new ArrayList\<Long\>*) | var | NSMutableArray* (*nil*) | |
+| Body Only     | list\<float\>                   | List\<Double\> (*new ArrayList\<Double\>*) | var | NSMutableArray* (*nil*) | |
+| Body Only     | list\<string\>                    | List\<String\> (*new ArrayList\<String\>*) | var | NSMutableArray* (*nil*) | |
+| Body Only     | map\<int\>                        | Map\<String, Long\> (*new LinkedHashMap\<String, Long\>*) | var | NSMutableDictionary* (*nil*) | |
+| Body Only     | map\<float\>                      | Map\<String, Double\> (*new LinkedHashMap\<String, Double\>*) | var | NSMutableDictionary (*nil*) | |
+| Body Only     | map\<string\>                     | Map\<String, String\> (*new LinkedHashMap\<String, String\>*) | var | NSMutableDictionary* (*nil*) | |
 | Body Only     | json                            | JSONObject (*null*) | var | NSString* (*nil*) | 암호화 및 검증 지원 불가 |
 
 <br/>
