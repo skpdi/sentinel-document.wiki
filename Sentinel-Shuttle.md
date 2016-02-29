@@ -6,7 +6,7 @@ Shuttle 은 포맷을 담당하고, 전송을 위해서는 Rake 를 사용해야
 
 ## 주의사항 - Client Shuttle 과 Server Shuttle 차이
 
-- Shuttle 은 스레드 세이프 하지 **않습니다**. (ThreadLocal 을 사용하거나 Spring 이라면 scope 등을 이용해주세요.)
+- Shuttle 은 스레드 세이프 하지 **않습니다**. 멀티 스레드 이슈가 있는 위치에서는 (e.g *Controller*) 매번 생성하거나, 무거울 경우 [ThreadLocal](https://docs.oracle.com/javase/7/docs/api/java/lang/ThreadLocal.html), Spring scope 등을 이용해주세요.
 - Client 용 Shuttle 은 Android, iOS, Javascript 버전을 지원하며, 의존성이 없습니다.
 - Server 용 Shuttle 은 Java 버전만 제공합니다. 의존성도 있으며, Shuttle.toString 을 사용해서 로깅합니다. (*toJSONObject* 가 아닙니다)
 
