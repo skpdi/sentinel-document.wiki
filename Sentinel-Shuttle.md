@@ -1,6 +1,6 @@
 # Sentinel Shuttle
 
-> Description : Sentinel Shuttle's english document is under preparation.
+> Notice : Sentinel Shuttle's english document is under preparation.
 
 
 Shuttle 은 로그의 포맷을 담당합니다. 정의된 로그의 설계도 대로, 기록해야 하는 컬럼을 Setter 메소드를 이용해서 편리하게 남길 수 있습니다.
