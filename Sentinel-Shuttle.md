@@ -105,7 +105,7 @@ shuttle.session_id("AF0EF").setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX
 // Sentinel에서 `setBodyOf` 메소드를 사용하지 않음을 표기한 경우에는 `setBodyByJSonString` 메소드를 이용해 Body 값을 기록 할 수 있음
 // (!) 사용을 권장하지 않습니다.
 // 주의사항
-// - JSon parsing 오류시 `toString` 메소드나 `toJSonObject` 메소드 이용시 빈 body가 리턴 됨 `{}`
+// - 세팅한 값이 올바른 JSon 형태가 아니라면, JSonObject로 parsing이 되지 않아 `toJSonObject` 메소드 이용시 빈 body가 리턴 됨
 // - 정의하지 않은 key값을 넣어도 오류가 발생하지 않음
 // - body의 `set` 메소드를 사용 후 `setBodyByJSonString` 메소드를 이용하면 기존 `set` 메소드로 세팅한 Body 값이 삭제됨
 shuttle.setBodyByJSonString("{\"auth_no\":\"A213213\",\"card_order\":1,"\"app_version\":\"2.3.1\"}");
@@ -155,7 +155,7 @@ SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
 // Sentinel에서 `setBodyOf` 메소드를 사용하지 않음을 표기한 경우에는 `bodyByJSonString` 값을 세팅해 Body 값을 기록 할 수 있음
 // (!) 사용을 권장하지 않습니다.
 // 주의사항
-// - JSon parsing 오류시 `toString` 메소드나 `toNSDictionary` 메소드 이용시 빈 body가 리턴 됨 `{}`
+// - 세팅한 값이 올바른 JSon 형태가 아니라면, `toString` 메소드나 `toNSDictionary` 메소드 이용시 JSonObject로 parsing이 되지 않아 빈 body가 리턴 됨 `{}`
 // - 정의하지 않은 key값을 넣어도 오류가 발생하지 않음
 // - body의 `set` 메소드를 사용 후 `setBodyByJSonString` 메소드를 이용하면 기존 `set` 메소드로 세팅한 Body 값이 삭제됨
 [shuttle bodyByJSonString:@"{\"auth_no\":\"A213213\",\"card_order\":1,","\"app_version\":\"2.3.1\"}"];                     
@@ -207,7 +207,7 @@ shuttle.setSession_id("AFD0104").setBodyOf_event_purchase__event_purchase("event
 // Sentinel에서 `setBodyOf` 메소드를 사용하지 않음을 표기한 경우에는 `bodyByJSonString` 값을 세팅해 Body 값을 기록 할 수 있음
 // (!) 사용을 권장하지 않습니다.
 // 주의사항
-// - JSon parsing 오류시 `getImmutableJSONObject` 메소드 호출하면 빈 body `{}`가 리턴 됨
+// - 세팅한 값이 올바른 JSon 형태가 아니라면, `getImmutableJSONObject` 메소드 이용시 parsing이 되지 않아 빈 body `{}`가 리턴 됨
 // - 정의하지 않은 key값을 넣어도 오류가 발생하지 않음
 // - body의 `set` 메소드를 사용 후 `setBodyByJSonString` 메소드를 이용하면 기존 `set` 메소드로 세팅한 Body 값이 삭제됨
 shuttle.setBodyByJSonString("{\"auth_no\":\"A213213\",\"card_order\":2,\"app_version\":\"2.3.1\"}");
