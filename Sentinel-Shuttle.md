@@ -101,6 +101,14 @@ shuttle.setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", null /* 값�
 
 // session_id 헤더 값을 기록하고, 나머지 Body 값을 setBodyOf 메소드를 이용해서 기록하는 경우
 shuttle.session_id("AF0EF").setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", null ,"MM/YY");
+
+// Sentinel에서 `setBodyOf` 메소드를 사용하지 않음을 표기한 경우에는 `setBodyByJSonString` 메소드를 이용해 Body 값을 기록 할 수 있음
+// (!) 사용을 권장하지 않습니다.
+// 주의사항
+// - JSon parsing 오류시 `toString` 메소드나 `toJSonObject` 메소드 이용시 빈 body가 리턴 됨 `{}`
+// - 정의하지 않은 key값을 넣어도 오류가 발생하지 않음
+// - body의 `set` 메소드를 사용 후 `setBodyByJSonString` 메소드를 이용하면 기존 `set` 메소드로 세팅한 Body 값이 삭제됨
+shuttle.setBodyByJSonString("{\"auth_no\":\"A213213\",\"card_order\":1,"\"app_version\":\"2.3.1\"}");
 ```
 
 <br/>
@@ -143,6 +151,14 @@ SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
 // setBodyOf 메소드는 필요한 컬럼들을 모두 파라미터로 넘겨야 하기 때문에, 실수로 누락할 일이 없습니다.
 // setBodyOf 메소드를 이용하면, page_id, action_id 는 자동으로 기록됩니다. 이외의 Header 값은 직접 체이닝해서 사용해야 합니다.
 [shuttle setBodyOf_allcoupon_brand_brandcoupon__list_tap_coupon_with_brand_id:@"123123"];
+
+// Sentinel에서 `setBodyOf` 메소드를 사용하지 않음을 표기한 경우에는 `bodyByJSonString` 값을 세팅해 Body 값을 기록 할 수 있음
+// (!) 사용을 권장하지 않습니다.
+// 주의사항
+// - JSon parsing 오류시 `toString` 메소드나 `toNSDictionary` 메소드 이용시 빈 body가 리턴 됨 `{}`
+// - 정의하지 않은 key값을 넣어도 오류가 발생하지 않음
+// - body의 `set` 메소드를 사용 후 `setBodyByJSonString` 메소드를 이용하면 기존 `set` 메소드로 세팅한 Body 값이 삭제됨
+[shuttle bodyByJSonString:@"{\"auth_no\":\"A213213\",\"card_order\":1,","\"app_version\":\"2.3.1\"}"];                     
 
 // clearBody 메소드를 이용해서, 값을 비울 수 있습니다.
 [shuttle clearBody];
@@ -188,6 +204,13 @@ shuttle.setBodyOf_event_purchase__event_purchase("event_name","purchase_id", pur
 // setBodyOf 메소드는 Body 값을 기록하므로 추가적인 Header 값을 기록하기 위해서는 다음처럼 체이닝해서 사용합니다.
 shuttle.setSession_id("AFD0104").setBodyOf_event_purchase__event_purchase("event_name","purchase_id", purchase_amount);
 
+// Sentinel에서 `setBodyOf` 메소드를 사용하지 않음을 표기한 경우에는 `bodyByJSonString` 값을 세팅해 Body 값을 기록 할 수 있음
+// (!) 사용을 권장하지 않습니다.
+// 주의사항
+// - JSon parsing 오류시 `getImmutableJSONObject` 메소드 호출하면 빈 body `{}`가 리턴 됨
+// - 정의하지 않은 key값을 넣어도 오류가 발생하지 않음
+// - body의 `set` 메소드를 사용 후 `setBodyByJSonString` 메소드를 이용하면 기존 `set` 메소드로 세팅한 Body 값이 삭제됨
+shuttle.setBodyByJSonString("{\"auth_no\":\"A213213\",\"card_order\":2,\"app_version\":\"2.3.1\"}");
 
 // clearBody 메소드를 이용해서, 값을 비울 수 있습니다.
 shuttle.clearBody();
