@@ -108,7 +108,7 @@ shuttle.session_id("AF0EF").setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX
 // - 세팅한 값이 올바른 JSon 형태의 String이 아니라면, JSonObject로 parsing이 되지 않아 `toJSonObject` 메소드 이용시 빈 body가 리턴 됨
 // - 정의하지 않은 key값을 넣어도 오류가 발생하지 않음
 // - body의 `set` 메소드를 사용 후 `setBodyByJSonString` 메소드를 이용하면 기존 `set` 메소드로 세팅한 Body 값이 사라짐
-// - `set` 메소드로 세팅 후 `setBodyByJSonString` 메소드를 이용하여 재 Body를 재 세팅하면 `set` 메소드로 세팅한 값을 `get` 메소드로 얻을 수 있지만, toJSONObject() 메소드나, toString() 메소드 호출 시에는 `setBodyByJSonString`의 Body값만이 출력되게 됨.  
+// - `set` 메소드로 세팅 후 `setBodyByJSonString` 메소드를 이용하여 Body를 재 세팅하면 `set` 메소드로 세팅한 값을 `get` 메소드로 얻을 수는 있지만, toJSONObject() 메소드나, toString() 메소드 호출 시에는 `setBodyByJSonString`의 Body값만이 출력되게 됨.  
 shuttle.setBodyByJSonString("{\"auth_no\":\"A213213\",\"card_order\":1,"\"app_version\":\"2.3.1\"}");
 ```
 
