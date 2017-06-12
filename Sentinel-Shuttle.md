@@ -232,13 +232,12 @@ rake.track(shuttle.getImmutableJSONObject());
 ```
 
 ## 관련페이지
-- LogAgent 사용자를 위한 Shuttle 포맷 가이드
-- Sentinel Shuttle Class Design
-- Sentinel Shuttle Maintainer Guide
-- Sentinel Shuttle 에서 사용 가능한 타입
-- Server 용 Shuttle 사용법
+- [LogAgent 사용자를 위한 Shuttle 포맷 가이드](http://wiki.skplanet.com/pages/viewpage.action?pageId=73762119)
+- [Sentinel Shuttle Maintainer Guide](http://wiki.skplanet.com/display/DIT/Sentinel+Shuttle+Maintainer+Guide)
+- [Sentinel Shuttle에서 사용 가능한 타입](http://wiki.skplanet.com/pages/viewpage.action?pageId=73792210)
+- [Server 용 Shuttle 사용법 - 암호화 의존성 추가](http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456)
 
-
+[센티넬 홈페이지](http://sentinel.skplanet.com:9090/)
 
 
 
