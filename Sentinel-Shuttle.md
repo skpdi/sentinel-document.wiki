@@ -82,7 +82,7 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 
 <br/>
 
-#### 사용법
+## 사용법
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다. 
 
 - 서버용 Shuttle 의 경우 암호화 관련 의존성이 있습니다. [서버용 셔틀 사용법](http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456) 페이지 참조 부탁드립니다. (내부망)
