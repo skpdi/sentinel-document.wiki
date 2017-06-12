@@ -237,7 +237,5 @@ rake.track(shuttle.getImmutableJSONObject());
 - [Sentinel Shuttle에서 사용 가능한 타입](http://wiki.skplanet.com/pages/viewpage.action?pageId=73792210)
 - [Server 용 Shuttle 사용법 - 암호화 의존성 추가](http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456)
 
-[센티넬 홈페이지](http://sentinel.skplanet.com:9090/)
-
 
 
