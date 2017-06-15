@@ -33,17 +33,17 @@ Shuttle is in charge of a format only. In order to transfer data, Shuttle must b
 | Body Only     | map\<int\>                        | Map\<String, Long\> (*new LinkedHashMap\<String, Long\>*) | var | NSMutableDictionary* (*nil*) | |
 | Body Only     | map\<float\>                      | Map\<String, Double\> (*new LinkedHashMap\<String, Double\>*) | var | NSMutableDictionary (*nil*) | |
 | Body Only     | map\<string\>                     | Map\<String, String\> (*new LinkedHashMap\<String, String\>*) | var | NSMutableDictionary* (*nil*) | |
-| Body Only     | json                            | JSONObject (*null*) | var | NSString* (*nil*) | encipherment and verification will not be provided  |
+| Body Only     | json                            | JSONObject (*null*) | var | NSString* (*nil*) | encryption and verification will not be provided  |
 
 <br/>
 
 > If you use JSON type for Body column type, such errors below might occur.
 
 > Since Body is 1depth, Body will be more than 2 depth in this case.
-> Encipherment would not be provided for the value which json depth is more than 2.
+> Encryption would not be provided for the value which json depth is more than 2.
 > Verification would not be provided for the value which Json depth is more than 2.
 
-> You should be aware of those issues and discuss DIA for log encipherment or verification issues.
+> You should be aware of those issues and discuss DIA for log encryption or verification issues.
 
 > For your information, json value with several depth can be extracted using get_json_object() function in Hive.
 
@@ -85,7 +85,7 @@ To sum up, be aware that even though `null` value can be used to express **empty
 #### How to use Shuttle
 Shuttle **jar** file can be included in class pass and use like the below.
 
-- In terms of Shuttle for server, it has a dependency regarding to encipherment. Please refer to [how to use Shuttle for server](http://wiki.skplanet.com/display/DIT/Instruction+to+use+Shuttle+for+Server) web page. (Internal network)
+- In terms of Shuttle for server, it has a dependency regarding to encryption. Please refer to [how to use Shuttle for server](http://wiki.skplanet.com/display/DIT/Instruction+to+use+Shuttle+for+Server) web page. (Internal network)
 
 ```java
 // Create
