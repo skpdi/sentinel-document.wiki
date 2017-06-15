@@ -83,7 +83,7 @@ To sum up, be aware that even though `null` value can be used to express **empty
 <br/>
 
 #### How to use Shuttle
-Shuttle **jar** file can be included in class pass and use like the below
+Shuttle **jar** file can be included in class pass and use like the below.
 
 - In terms of Shuttle for server, it has a dependency regarding to encipherment. Please refer to [how to use Shuttle for server](http://wiki.skplanet.com/display/DIT/Instruction+to+use+Shuttle+for+Server) web page. (Internal network)
 
@@ -96,7 +96,7 @@ SampleSentinelShuttle shuttle = new SampleSentinelShuttle();
 shuttle.page_id("/main/card/list").action_id("tap.my_card").card_num("2012-3XXX-XXXX-XXXX").card_company("Hana SK").expired_date("MM/YY"); 
 
 
-// You can set Body value at once using 'setBodyOf' method. In this case, only *Body* is set like a method name
+// You can set Body value at once using 'setBodyOf' method. In this case, only *Body* is set like a method name.
 // *KEY* header value in the method name will be set automatically. (In this example, 'page_id', 'action_id' are set to 'main_card_list'. 'tap_my_card')
 shuttle.setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", null /* if you don't want to record the value */,"MM/YY");
 // When you record session_id header value and record other Body value using setBodyOf method.
@@ -117,13 +117,13 @@ shuttle.setBodyByJSonString("{\"auth_no\":\"A213213\",\"card_order\":1,"\"app_ve
 To transfer value entered Shuttle to **Rake**, use  like the below.  ( Refer to [Rake-Android API](https://github.com/skpdi/rake-document/wiki/1.-Rake-Android-(%ED%95%9C%EA%B5%AD%EC%96%B4)) ) 
 
 ```java
-// Please call 'toString()' not 'toJSONObject()' for Server Shuttle
+// Please call 'toString()' not 'toJSONObject()' for Server Shuttle.
 // Server Shuttle wiki - http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456 
 
 rake.track(shuttle.toJSONObject());
 ```
 
-`toString` method can be used for debugging
+`toString` method can be used for debugging.
 
 ```java
 logger.debug(shuttle.toString());
@@ -136,7 +136,7 @@ logger.debug(shuttle.toString());
 Shuttle file can be included into the project and used like the below. 
 
 ```objective-c
-// Caution: this code is an instruction for client shuttle
+// Caution: this code is an instruction for client shuttle.
 
 // Create
 SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
@@ -174,7 +174,7 @@ Use  the code below to transfer value recorded Shuttle to **Rake**. ( Refer to [
 [rake track:[shuttle toNSDictionary]];
 ```
 
-`toString` method can be used for debugging
+`toString` method can be used for debugging.
 ```objective-c
 NSLog(@"%@",[shuttle toString]);
 ```
@@ -196,7 +196,7 @@ var shuttle = new SampleSentinelShuttle();
 shuttle.setPage_id("new page").setAction_id("hello action");
 
 
-// However, it is recommended to use setBodyOf method rather than the method above
+// However, it is recommended to use setBodyOf method rather than the method above.
 // If you use like the above, calling a method could be omitted by accident.
 // Since setBodyOf method must transfer all the needed columns to parameter, the columns would not be omitted by accident. 
 // If you use setBodyOf method, page_id, action_id would be recorded automatically.
@@ -214,7 +214,7 @@ shuttle.setSession_id("AFD0104").setBodyOf_event_purchase__event_purchase("event
 // - If you reset Body using 'setBodyByJSonString' method after setting with 'set' method, only Body value set by 'setBodyByJSonString' would be extracted when you call 'getImmutableJSONObject' method
 shuttle.setBodyByJSonString("{\"auth_no\":\"A213213\",\"card_order\":2,\"app_version\":\"2.3.1\"}");
 
-// You can clear value using clearBody method
+// You can clear value using clearBody method.
 shuttle.clearBody();
 ```
 
