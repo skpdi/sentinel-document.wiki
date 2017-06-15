@@ -205,8 +205,7 @@ shuttle.setBodyOf_event_purchase__event_purchase("event_name","purchase_id", pur
 // Since setBodyOf method records Body value, you need to chaining like the below in order to record additional Header value.
 shuttle.setSession_id("AFD0104").setBodyOf_event_purchase__event_purchase("event_name","purchase_id", purchase_amount);
 
-// 
-If you selected not to use 'setBodyOf' method in Sentinel, you can record Body value by setting 'bodyByJSonString' value. 
+// If you selected not to use 'setBodyOf' method in Sentinel, you can record Body value by setting 'bodyByJSonString' value. 
 // It is not recommended to use (!)
 // Caution
 // - If set value is not string in an appropriate JSon format, empty body would be returned because it would not be parsing when you use 'getImmutableJSONObject' method.
