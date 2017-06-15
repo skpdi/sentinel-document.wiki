@@ -38,10 +38,13 @@ Shuttle is in charge of a format only. In order to transfer data, Shuttle must b
 <br/>
 
 > If you use JSON type for Body column type, such errors below might occur.
+
 > Since Body is 1depth, Body will be more than 2 depth in this case.
-> Encipherment would not be provided for the value which json depth is more than 2
-> Verification would not be provided for the value which Json depth is more than 2
-> You should be aware of those issues and discuss DIA for log encipherment or verification issues. 
+> Encipherment would not be provided for the value which json depth is more than 2.
+> Verification would not be provided for the value which Json depth is more than 2.
+
+> You should be aware of those issues and discuss DIA for log encipherment or verification issues.
+
 > For your information, json value with several depth can be extracted using get_json_object() function in Hive.
 
 <br/>
@@ -135,11 +138,11 @@ Shuttle file can be included into the project and used like the below.
 ```objective-c
 // Caution: this code is an instruction for client shuttle
 
-// 생성 Create
+// Create
 SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
 
 // Setting field (column) value
-// You can use the setter method that the name is same as the column name that you need to record
+// You can use the setter method that the name is same as the column name that you need to record.
 // For example, if you need to record 'page_id' value, use 'page_id' method.
 [shuttle page_id:@"/main/card/list"];
 [shuttle action_id:@"tap.my_card"]; 
