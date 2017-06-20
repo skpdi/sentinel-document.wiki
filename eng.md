@@ -83,7 +83,7 @@ To sum up, be aware that even though `null` value can be used to express **empty
 
 <br/>
 
-#### 사용법 무엇의? 
+#### How to use Shuttle
 Shuttle **jar** file can be included into class pass and used like the below
 
 - In terms of Shuttle for server, it has a dependency regarding to encryption. Please refer to [how to use Shuttle for server](http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456) web page. (Internal network)
