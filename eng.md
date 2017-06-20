@@ -15,7 +15,7 @@ Shuttle is in charge of a format only. In order to transfer data, Shuttle must b
 -  Create a log format (JSON/TSV) automatically
 
 ## Caution - differences between Shuttle for Client and Shuttle for Server
-- Shuttle is **not** thread safe. If you need to use multi thread (e.g. *Controller*), create shuttle every time, and if it is too heavy to create shuttle every time, please use Thread Local, Spring scope.  (https://docs.oracle.com/javase/7/docs/api/java/lang/ThreadLocal.html)
+- Shuttle is **not** thread safe. If you need to use multi thread (e.g. *Controller*), create shuttle every time, and if it is too heavy to create shuttle every time, please use [Thread Local](https://docs.oracle.com/javase/7/docs/api/java/lang/ThreadLocal.html), Spring scope.  
 - Shuttle for Client supports Android, iOS, Javascript version without a dependency
 - Shuttle for Server supports a Java version only. It has a dependency. You need to use  Shuttle.toString (Not *toJSONObject*)
 
