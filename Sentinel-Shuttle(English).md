@@ -33,7 +33,7 @@ Shuttle is in charge of a format only. In order to transfer data, Shuttle must b
 | Body Only     | map\<int\>                        | Map\<String, Long\> (*new LinkedHashMap\<String, Long\>*) | var | NSMutableDictionary* (*nil*) | |
 | Body Only     | map\<float\>                      | Map\<String, Double\> (*new LinkedHashMap\<String, Double\>*) | var | NSMutableDictionary (*nil*) | |
 | Body Only     | map\<string\>                     | Map\<String, String\> (*new LinkedHashMap\<String, String\>*) | var | NSMutableDictionary* (*nil*) | |
-| Body Only     | json                            | JSONObject (*null*) | var | NSString* (*nil*) | encryption and verification will not be supported|
+| Body Only     | json                            | JSONObject (*null*) | var | NSMutableDictionary* (*nil*) | encryption and verification will not be supported|
 
 <br/>
 
