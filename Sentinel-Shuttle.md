@@ -34,7 +34,7 @@ Shuttle 은 포맷만 담당하며, 전송을 위해서는 [Rake](https://github
 | Body Only     | map\<int\>                        | Map\<String, Long\> (*new LinkedHashMap\<String, Long\>*) | var | NSMutableDictionary* (*nil*) | |
 | Body Only     | map\<float\>                      | Map\<String, Double\> (*new LinkedHashMap\<String, Double\>*) | var | NSMutableDictionary (*nil*) | |
 | Body Only     | map\<string\>                     | Map\<String, String\> (*new LinkedHashMap\<String, String\>*) | var | NSMutableDictionary* (*nil*) | |
-| Body Only     | json                            | JSONObject (*null*) | var | NSString* (*nil*) | 암호화 및 검증 지원 불가 |
+| Body Only     | json                            | JSONObject (*null*) | var | NSMutableDictionary* (*nil*) | 암호화 및 검증 지원 불가 |
 
 <br/>
 
