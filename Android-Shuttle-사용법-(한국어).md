@@ -31,11 +31,19 @@ shuttle.page_id("/main/card/list")
 // 이 경우 메소드 이름처럼 *Body* 만 세팅되고, 메소드 이름에 나와있는 *KEY* 헤더값이 자동 세팅됩니다. 
 // 'setBodyOf' 메소드를 이용할 경우, 이전에 입력했던 모든 body 값을 삭제한 다음 인자로 받은 body 값을 새로 입력합니다.
 // (이 예제에서는 `page_id`, `action_id` 가 `main_card_list`, `tap_my_card` 로 세팅)
-shuttle.setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", null /* 값을 기록하고 싶지 않은 경우 null 입력 */,"MM/YY");
+shuttle.setBodyOfMain_card_list__tap_my_card(
+                                        "2012-3XXX-XXXX-XXXX", 
+                                        null /* 값을 기록하고 싶지 않은 경우 null 입력 */,
+                                        "MM/YY"
+);
 
 // session_id 헤더 값을 기록하고, 나머지 Body 값을 setBodyOf 메소드를 이용해서 기록하는 경우
 shuttle.session_id("AF0EF")
-       .setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", null ,"MM/YY");
+       .setBodyOfMain_card_list__tap_my_card(
+                                         "2012-3XXX-XXXX-XXXX", 
+                                         null ,
+                                         "MM/YY"
+       );
 ```
 
 <br/>
