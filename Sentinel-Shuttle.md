@@ -3,6 +3,7 @@ Sentinel Schema를 통해 정의된 규격대로 로그를 남길 수 있도록 
 
 [센티넬 홈페이지](http://sentinel.skplanet.com:9090/)에서 다운 받을 수 있습니다. 
 Shuttle 은 포맷만 담당하며, 전송을 위해서는 [Rake](https://github.com/skpdi/rake-document/wiki)와 같이 사용해야 합니다.
+사용 가이드는 아래 목록에 추가된 링크를 참고해 주세요.
 
 - Client용 Shuttle
   - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
@@ -44,9 +45,8 @@ Shuttle 은 포맷만 담당하며, 전송을 위해서는 [Rake](https://github
 
 > Body 컬럼의 타입으로 JSON 타입을 사용하는 경우 다음과 같은 문제가 발생할 수 있습니다. 
 
-> Body가 1depth 이기 때문에, 이 경우 2 depth 이상이 됩니다.)
-> json 의 depth가 2 이상인 값에 대해 암호화를 지원하지 않습니다.
-> Json 의 depth가 2 이상인 값에 대해 검증을 지원하지 않습니다.
+> Body가 1 depth 이기 때문에, 이 경우 2 depth 이상이 됩니다.
+> json 의 depth가 2 이상인 값에 대해 검증 및 암호화를 지원하지 않습니다.
 
 > 위 사항에 대해서 고려하시고 사용하셔야 하며, 로그 암호화나 검증 문제는 DAS/DA 와 상의하셔야 합니다.
  
