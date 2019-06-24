@@ -10,5 +10,5 @@
     - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-Usage)
     - [iOS](https://github.com/skpdi/sentinel-document/wiki/iOS-Shuttle-Usage)
     - [Javascript](https://github.com/skpdi/sentinel-document/wiki/Javascript-Shuttle-Usage)
-  - Server 버전 사용법
+  - Server Version Usage
     - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-Usage)
