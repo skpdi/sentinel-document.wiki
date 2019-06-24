@@ -18,10 +18,10 @@ SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
 // setBodyOf 메소드는 필요한 컬럼들을 모두 파라미터로 넘겨야 하기 때문에, 실수로 누락할 일이 없습니다.
 // setBodyOf 메소드를 이용하면, page_id, action_id 는 자동으로 기록됩니다.
 // setBodyOf 메소드를 이용할 경우, 이전에 입력했던 모든 body 값을 삭제한 다음 인자로 받은 body 값을 새로 입력한다는 점을 참고 바랍니다.
-[shuttle setBodyOfMain_card_list__tap_my_card__with__serial_no:@"2012-3XXX-XXXX-XXXX", card:nil, date:@"MM/YY"];                  
+[shuttle setBodyOfMain_card_list__tap_my_card__with__serial_no:@"2012-3XXX-XXXX-XXXX" card:nil date:@"MM/YY"];                  
 
 // 이외의 Header 값은 직접 체이닝해서 사용해야 합니다.
-[[shuttle session_Id:@"AF0EF"] setBodyOfMain_card_list__tap_my_card__with__serial_no:@"2012-3XXX-XXXX-XXXX", card:nil, date:@"MM/YY"];
+[[shuttle session_Id:@"AF0EF"] setBodyOfMain_card_list__tap_my_card__with__serial_no:@"2012-3XXX-XXXX-XXXX" card:nil date:@"MM/YY"];
 ```
 
 <br/>
