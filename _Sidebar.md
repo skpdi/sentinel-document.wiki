@@ -7,7 +7,7 @@
     - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [Sentinel Shuttle(English)](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle(English))
   - Client Version Usage
-    - Android (TBD)
+    - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-Usage)
     - iOS (TBD)
     - Javascript (TBD)
   - Server 버전 사용법
