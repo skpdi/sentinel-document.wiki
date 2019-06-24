@@ -1,6 +1,7 @@
 This is how to use the Shuttle library for iOS created on the Sentinel Log Definitions page.<br/>
 Shuttle for Android was developed in Objective-C.
 
+### How to use
 ```objective-c
 // Create Shuttle Instance
 SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
