@@ -3,7 +3,7 @@ Sentinel Schema를 통해 정의된 규격대로 로그를 남길 수 있도록 
 
 [센티넬 홈페이지](http://sentinel.skplanet.com:9090/)에서 다운 받을 수 있습니다. 
 Shuttle 은 포맷만 담당하며, 전송을 위해서는 각 환경에 맞는 입수도구와 같이 사용해야 합니다.
-사용 가이드는 아래 목록에 추가된 링크를 참고해 주세요.
+환경별 사용 가이드는 아래 목록에 추가된 링크를 참고해 주세요.
 
 - Client용 Shuttle
   - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95) (Rake Android와 사용)
