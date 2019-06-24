@@ -39,7 +39,7 @@ shuttle.session_id("AF0EF")
 
 <br/>
 
-To transfer the Shuttle that values are entered to **Rake Android**, use like the below.  ( Refer to [Rake-Android API](https://github.com/skpdi/rake-document/wiki/1.-Rake-Android-(%ED%95%9C%EA%B5%AD%EC%96%B4)) ) 
+To transfer the Shuttle that values are entered to **Rake Android**, use like the below.  ( Refer to [Rake-Android API](https://github.com/skpdi/rake-document/wiki/1.-Rake-Android-(English)) ) 
 
 ```java
 rake.track(shuttle.toJSONObject());
