@@ -54,21 +54,7 @@ Please refer to the links added to the list below for environment-specific usage
 
 <br/>
 
-## Usage
-
-### Java (Client, Server)
-
-#### For Obfuscation
- 
-When you obfuscate Android APK, Shuttle **must** be exempted from the obfuscation object. 
-
-```
--keep class com.skplanet.pdp.sentinel.shuttle.** { *; }
-```
-
-<br/>
-
-#### For default value (default value), null, Empty string(Empty String)
+## For default value (default value), null, Empty string(Empty String)
 
 | Field: Header / Body | Shuttle: Client / Server |  INPUT: none / `null` / `""` | STORAGE: Kafka, HDFS | OUTPUT | note | migration |
 | -------------------- | ------------------------ | ---------------------------- | -------------------- | -------| ----- | ----- |
