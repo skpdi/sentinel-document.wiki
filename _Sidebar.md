@@ -1,6 +1,6 @@
 - [Sentinel Shuttle(한국어)](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle)
   - Client 버전 사용법
-    - Android (TBD)
+    - [Android](https://github.com/skpdi/sentinel-document/wiki/Client-Shuttle-Usage---Android-(%ED%95%9C%EA%B5%AD%EC%96%B4))
     - iOS (TBD)
     - Javascript (TBD)
   - Server 버전 사용법
