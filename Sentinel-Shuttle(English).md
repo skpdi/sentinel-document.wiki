@@ -1,10 +1,15 @@
 
 This is a library managing a format to leave logs based on the defined standard through Sentinel Schema.
 You can conveniently leave logs to the column using Setter method.You can download Shuttle from [Sentinel Webpage](http://sentinel.skplanet.com:9090/)
-Shuttle is in charge of a format only. In order to transfer data, Shuttle must be used with [Rake](https://github.com/skpdi/rake-document/wiki).
+Shuttle is in charge of a format only. In order to transfer data, Shuttle must be used with Log Collection Tools.<br/>
+Please refer to the links added to the list below for environment-specific usage guides.
 
-- Shuttle for Client (Java, Objective-C, JavaScript)
-- Shuttle for Server (Java)
+- Client용 Shuttle
+  - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-Usage) (use with Rake Android)
+  - [iOS](https://github.com/skpdi/sentinel-document/wiki/iOS-Shuttle-Usage) (use with Rake iOS)
+  - [Javascript](https://github.com/skpdi/sentinel-document/wiki/Javascript-Shuttle-Usage) (use with Rake Javascript)
+- Server용 Shuttle
+  - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-Usage) (use with RakeAPI, LogAgent, Direct-Kafka)
 
 ## Effect
 - It can prevent field name error. (IDE auto-fill)
@@ -83,149 +88,6 @@ To sum up, be aware that even though `null` value can be used to express **empty
 
 <br/>
 
-#### How to use Shuttle
-Shuttle **jar** file can be included into class pass and used like the below
-
-- In terms of Shuttle for server, it has a dependency regarding to encryption. Please refer to [how to use Shuttle for server](http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456) web page. (Internal network)
-
-```java
-// Create
-SampleSentinelShuttle shuttle = new SampleSentinelShuttle();
-
-// You can use setter method that the name is same as the field name to record data in the header or body
-// For example, use 'page_id' method to record 'page_id' value. 
-shuttle.page_id("/main/card/list").action_id("tap.my_card").card_num("2012-3XXX-XXXX-XXXX").card_company("Hana SK").expired_date("MM/YY"); 
-
-
-// You can set Body value at once using 'setBodyOf' method. In this case, only *Body* is set like the method name
-// *KEY* header value in the method name will be set automatically. (In this example, 'page_id', 'action_id' are set to 'main_card_list'. 'tap_my_card')
-shuttle.setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", null /* if you don't want to record the value */,"MM/YY");
-// When you record session_id header value and record other Body value using setBodyOf method.
-shuttle.session_id("AF0EF").setBodyOfMain_card_list__tap_my_card("2012-3XXX-XXXX-XXXX", null ,"MM/YY"); 
-
-// When you selected not to use 'setBodyOf' method in Sentinel, use 'SetBodyByJSonString' method to record Body value. 
-// It is not recommended to use (!)
-// Caution
-// -If a set value is not String an in appropriate JSon format, it would not be parsing to JSonObject so that an empty body will be returned when you use 'toJSonObject' method. 
-// - Error does not occur even though undefined key value is entered.
-// - If you use 'SetBodyByJSonString' method after using 'set' method in body, the current Body value set by 'set' method would disappear. 
-// - If you reset Body using 'setBodyByJSonString' method after setting with 'set' method, you would be able to obtain a value, which is set by 'set' method, using 'get' method but, if you call toJSONObject() method or toString() method, only Body value of 'setBodyByJSonString' would be printed.
-shuttle.setBodyByJSonString("{\"auth_no\":\"A213213\",\"card_order\":1,"\"app_version\":\"2.3.1\"}"); 
-```
-
-<br/>
-
-To transfer the Shuttle that values are entered to **Rake**, use like the below.  ( Refer to [Rake-Android API](https://github.com/skpdi/rake-document/wiki/1.-Rake-Android-(%ED%95%9C%EA%B5%AD%EC%96%B4)) ) 
-
-```java
-// Please call 'toString()' not 'toJSONObject()' for Shuttle for Server
-// Shuttle for server wiki - http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456 
-
-rake.track(shuttle.toJSONObject());
-```
-
-`toString` method can be used for debugging
-
-```java
-logger.debug(shuttle.toString());
-```
-
-<br/>
-
-### Objective-C (Client Only)
-
-Shuttle file can be included into the project and used like the below. 
-
-```objective-c
-// Caution: this code is an instruction for shuttle for client
-
-// Create
-SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
-
-// Setting the field (column) value
-// You can use the setter method that the name is same as the column name that you need to record
-// For example, if you need to record 'page_id' value, use 'page_id' method.
-[shuttle page_id:@"/main/card/list"];
-[shuttle action_id:@"tap.my_card"]; 
-
-// However, it is recommended to use setBodyOf method rather than the method above.
-// This is because if you use like the above, calling a method could be omitted by accident. 
-// Since setBodyOf method must transfer all the necessary columns to parameter, the columns would not be omitted. 
-// If you use setBodyOf method, page_id, action_id are recorded automatically. You need to chaining by yourself for other Header values. 
-[shuttle setBodyOf_allcoupon_brand_brandcoupon__list_tap_coupon_with_brand_id:@"123123"];
-
-// If you selected not to use 'setBodyOf' method in Sentinel, you can set 'bodyByJSonString' value to record Body value. 
-// It is not recommended to use (!)
-// Caution
-// -If the set value is not NSString in an appropriate JSon format, empty body would be returned '{}' because it would not be parsing to JSonObject when you use either 'toSting' method or 'toNSDictionary' method.
-// - Error would not occur even though you enter the undefined key value.
-// - If you use 'bodyByJSonString setter' method after using 'setter' method in body, the Body value, which is set by 'setter' method, would disappear. 
-// - If you reset Body using 'bodyByJSonString setter' method after set using 'setter' method, you could obtain a value, which is set by 'setter' method, using 'getter' method. However, only Body value of 'bodyByJSonString' would be extracted when you call 'getImmutableJSONObject' method.
-[shuttle bodyByJSonString:@"{\"auth_no\":\"A213213\",\"card_order\":1,","\"app_version\":\"2.3.1\"}"];                     
-
-// You can empty the value using clearBody method.
-[shuttle clearBody];
-```
-
-<br/>
-
-Use  the code below to transfer Shuttlet that values are entered to **Rake**. ( Refer to [Rake-iPhone API](https://github.com/skpdi/rake-document/wiki/2.-Rake-iPhone-(%ED%95%9C%EA%B5%AD%EC%96%B4)) ) 
-
-```objective-c
-[rake track:[shuttle toNSDictionary]];
-```
-
-`toString` method can be used for debugging
-```objective-c
-NSLog(@"%@",[shuttle toString]);
-```
-<br/>
-
-### Javascript (Client Only)
-
-Shuttle file can be used after loading with <\script\> like the below. 
-
-```javascript
-// Caution: this code is an instruction for client shuttle.
-
-// Create
-var shuttle = new SampleSentinelShuttle();
-
-// Setting the field (column) value
-// You can use setter method that the name is same as the column you need to record. 
-// For example, if you need to record 'page_id' value, use 'setPage_id' method. 
-shuttle.setPage_id("new page").setAction_id("hello action");
-
-
-// However, it is recommended to use setBodyOf method rather than the method above
-// If you use like the above, calling a method could be omitted by accident.
-// Since setBodyOf method must transfer all the necessary columns to parameter, the columns would not be omitted by accident. 
-// If you use setBodyOf method, page_id, action_id would be recorded automatically.
-shuttle.setBodyOf_event_purchase__event_purchase("event_name","purchase_id", purchase_amount);  
-
-// Since setBodyOf method records Body value, you need to chaining like the below in order to record additional Header value
-shuttle.setSession_id("AFD0104").setBodyOf_event_purchase__event_purchase("event_name","purchase_id", purchase_amount);
-
-// If you selected not to use 'setBodyOf' method in Sentinel, you can record Body value by setting 'bodyByJSonString' value. 
-// It is not recommended to use (!)
-// Caution
-// - If the set value is not string in an appropriate JSon format, the empty body would be returned because it would not be parsing when you use 'getImmutableJSONObject' method.
-// - Error would not occur even though you enter the undefined key value. 
-// - If you use 'setBodyByJSonString' method after using 'set' method in the body, the existed Body value set by 'set' method would disappear.
-// - If you reset Body using 'setBodyByJSonString' method after setting with 'set' method, only Body value set by 'setBodyByJSonString' would be extracted when you call 'getImmutableJSONObject' method
-shuttle.setBodyByJSonString("{\"auth_no\":\"A213213\",\"card_order\":2,\"app_version\":\"2.3.1\"}");
-
-// You can clear value using clearBody method
-shuttle.clearBody();
-```
-
-<br/>
-
-Use the code below to transfer Shuttle that values are entered to **Rake** (Refer to [Rake-Web API](https://github.com/skpdi/rake-document/wiki/3.-Rake-Web-(%ED%95%9C%EA%B5%AD%EC%96%B4)) )
-
-```javascript
-rake.track(shuttle.getImmutableJSONObject());
-```
 
 ## Related web-page
 - [Types that you can use at the Sentinel Shuttle](http://wiki.skplanet.com/display/DIT/Types+that+you+can+use+at+the+Sentinel+Shuttle)
