@@ -1,9 +1,8 @@
-#iOS Shuttle 사용법
-
 Sentinel 로그정의서 페이지에서 생성한 iOS용 Shuttle 라이브러리 사용법 입니다.
 
 iOS용 Shuttle은 Objective-C로 개발되었습니다.
 
+### 사용법
 ```objective-c
 // Shuttle 인스턴스를 생성합니다.
 SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
