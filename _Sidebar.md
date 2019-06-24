@@ -4,7 +4,7 @@
     - iOS (TBD)
     - Javascript (TBD)
   - Server 버전 사용법
-    - Java (TBD)
+    - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95-(%ED%95%9C%EA%B5%AD%EC%96%B4))
 - [Sentinel Shuttle(English)](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle(English))
   - Client Version Usage
     - Android (TBD)
