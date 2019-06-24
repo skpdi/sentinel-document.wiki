@@ -1,4 +1,3 @@
-# Android Shuttle 사용법 
 Sentinel 로그정의서 페이지에서 생성한 Android용 Shuttle 라이브러리 사용법 입니다.
 
 Android용 Shuttle은 Java로 개발되었습니다.
