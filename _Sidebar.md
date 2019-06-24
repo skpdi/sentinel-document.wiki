@@ -1,4 +1,4 @@
-- 한국어
-  - [0. Sentinel Shuttle](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle)
-- English
-  - [0. Sentinel Shuttle](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle(English))
+- [Sentinel Shuttle(한국어)](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle)
+  - TBD
+- [Sentinel Shuttle(English)](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle(English))
+  - TBD
