@@ -1,6 +1,3 @@
-# Java Server Shuttle 사용법
-Sentinel 로그정의서 페이지에서 생성한 Java Server용 Shuttle 라이브러리 사용법 입니다.
-
 ### 암호화 관련
 서버용 Shuttle 의 경우 암호화 관련 의존성이 있습니다. [서버용 셔틀 사용법](http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456) 페이지를 참조 부탁드립니다. (SKP 내부망)
 
