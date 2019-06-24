@@ -2,15 +2,15 @@ Sentinel Schema를 통해 정의된 규격대로 로그를 남길 수 있도록 
 기록해야 하는 컬럼을 Setter 메소드를 이용해서 편리하게 남길 수 있습니다.
 
 [센티넬 홈페이지](http://sentinel.skplanet.com:9090/)에서 다운 받을 수 있습니다. 
-Shuttle 은 포맷만 담당하며, 전송을 위해서는 [Rake](https://github.com/skpdi/rake-document/wiki)와 같이 사용해야 합니다.
+Shuttle 은 포맷만 담당하며, 전송을 위해서는 각 환경에 맞는 입수도구와 같이 사용해야 합니다.
 사용 가이드는 아래 목록에 추가된 링크를 참고해 주세요.
 
 - Client용 Shuttle
-  - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
-  - [iOS](https://github.com/skpdi/sentinel-document/wiki/iOS-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
-  - [Javascript](https://github.com/skpdi/sentinel-document/wiki/Javascript-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
+  - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95) (Rake Android와 사용)
+  - [iOS](https://github.com/skpdi/sentinel-document/wiki/iOS-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95) (Rake iOS와 사용)
+  - [Javascript](https://github.com/skpdi/sentinel-document/wiki/Javascript-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95) (Rake Javascript와 사용)
 - Server용 Shuttle
-  - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
+  - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95) (RakeAPI, LogAgent, Direct-Kafka와 사용)
 
 ## 효과
 - 필드 이름 오타를 방지할 수 있습니다. (IDE 자동완성)
