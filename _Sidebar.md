@@ -2,9 +2,9 @@
   - Client 버전 사용법
     - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
     - [iOS](https://github.com/skpdi/sentinel-document/wiki/iOS-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
-    - Javascript (TBD)
+    - [Javascript](https://github.com/skpdi/sentinel-document/wiki/Javascript-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
   - Server 버전 사용법
-    - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95-(%ED%95%9C%EA%B5%AD%EC%96%B4))
+    - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
 - [Sentinel Shuttle(English)](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle(English))
   - Client Version Usage
     - Android (TBD)
