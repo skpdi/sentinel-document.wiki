@@ -1,4 +1,4 @@
-This is how to use the Shuttle library for iOS created on the Sentinel Log Definitions page.
+This is how to use the Shuttle library for iOS created on the Sentinel Log Definitions page.<br/>
 Shuttle for Android was developed in Objective-C.
 
 ```objective-c
