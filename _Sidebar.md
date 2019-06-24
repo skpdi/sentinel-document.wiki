@@ -8,7 +8,7 @@
 - [Sentinel Shuttle(English)](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle(English))
   - Client Version Usage
     - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-Usage)
-    - iOS (TBD)
+    - [iOS](https://github.com/skpdi/sentinel-document/wiki/iOS-Shuttle-Usage)
     - Javascript (TBD)
   - Server 버전 사용법
     - Java (TBD)
