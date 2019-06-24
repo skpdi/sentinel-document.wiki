@@ -41,7 +41,7 @@ shuttle.session_id("AF0EF")
 
 <br/>
 
-Server 입수 도구([RakeAPI](https://github.com/skpdi/sentinel-document/blob/master/RakeAPI.md), LogAgent, Direct Kafka)를 사용할 때 다음과 같이 사용합니다. (예시: RakeAPI)
+Server 입수 도구([RakeAPI](https://github.com/skpdi/sentinel-document/blob/master/RakeAPI.md), [LogAgent](https://github.com/skpdi/sentinel-document/blob/master/LogAgent.md), [Direct Kafka](https://github.com/skpdi/sentinel-document/blob/master/Direct-Kafka.md))를 사용할 때 다음과 같이 사용합니다. (예시: RakeAPI)
 
 ```java
 // shuttle의 toString()의 리턴값을 인자로 넘겨줍니다.
