@@ -1,7 +1,7 @@
 This is how to use the Shuttle library for Android created on the Sentinel Log Definitions page.<br/>
 Shuttle for Android was developed in Java.
 
-#### For Obfuscation
+### For Obfuscation
  
 When you obfuscate Android APK, Shuttle **must** be exempted from the obfuscation object. 
 
@@ -9,6 +9,7 @@ When you obfuscate Android APK, Shuttle **must** be exempted from the obfuscatio
 -keep class com.skplanet.pdp.sentinel.shuttle.** { *; }
 ```
 
+### How to use
 ```java
 // Create Shuttle Instance
 SampleSentinelShuttle shuttle = new SampleSentinelShuttle();
