@@ -1,7 +1,7 @@
 Sentinel 로그정의서 페이지에서 생성한 iOS용 Shuttle 라이브러리 사용법 입니다.
 
 iOS용 Shuttle은 Objective-C(`.h`,`.m`) / Swift(`.swift`) 파일을 제공합니다.
-> Swift 파일은 2019.6.26일 이후 빌드된 iOS Shuttle부터 제공합니다. 이전에 빌드된 버전에는 Objective-C 파일만 포함되어 있습니다.
+> Swift 파일은 2019.6.26. 이후 빌드된 iOS Shuttle부터 제공합니다. 이전에 빌드된 버전에는 Objective-C 파일만 포함되어 있습니다.
 
 ## 사용법
 현재 개발중인 iOS 어플리케이션의 언어와 맞는 Shuttle 파일을 프로젝트에 추가한 후 다음과 같이 개발합니다.
