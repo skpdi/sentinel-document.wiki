@@ -26,19 +26,19 @@ Please refer to the links added to the list below for environment-specific usage
 
 ## Schema Type - Shuttle Type
 
-| Header / Body | Schema Type (= Hive Table Type) | Java Type (default value in the parentheses) | Javascript | Objective-C | Note |
-| ------------- | ------------------------------- | ------------------------- | ---------- | ----------- | ---- |
-| Header / Body | string                          | String (*null*) | var | NSString* (*nil*) | |
-| Header / Body | int                             | Long (*null*) | var | NSNumber* (*nil*) | |
-| Header / Body | float                           | Double (*null*) | var | NSNumber* (*nil*) | |
-| Header Only   | fixed string(n)                 | String (*null*) | var | NSString* (*nil*) | |
-| Body Only     | list\<int\>                     | List\<Long\> (*new ArrayList\<Long\>*) | var | NSMutableArray* (*nil*) | |
-| Body Only     | list\<float\>                   | List\<Double\> (*new ArrayList\<Double\>*) | var | NSMutableArray* (*nil*) | |
-| Body Only     | list\<string\>                    | List\<String\> (*new ArrayList\<String\>*) | var | NSMutableArray* (*nil*) | |
-| Body Only     | map\<int\>                        | Map\<String, Long\> (*new LinkedHashMap\<String, Long\>*) | var | NSMutableDictionary* (*nil*) | |
-| Body Only     | map\<float\>                      | Map\<String, Double\> (*new LinkedHashMap\<String, Double\>*) | var | NSMutableDictionary (*nil*) | |
-| Body Only     | map\<string\>                     | Map\<String, String\> (*new LinkedHashMap\<String, String\>*) | var | NSMutableDictionary* (*nil*) | |
-| Body Only     | json                            | JSONObject (*null*) | var | NSMutableDictionary* (*nil*) | encryption and verification will not be supported|
+| Header / Body | Schema Type (= Hive Table Type) | Java Type (default value in the parentheses) 				   					  | Javascript | Objective-C 				  | Swift                   | Note |
+| ------------- | ------------------------------- | ------------------------------------------------------------- | ---------- | ---------------------------- | ----------------------- | ---- |
+| Header / Body | string                          | String (*null*) 		 				   					  | var 	   | NSString* (*nil*) 			  | String? (*nil*)			| 	   |
+| Header / Body | int                             | Long (*null*)			 				   					  | var 	   | NSNumber* (*nil*) 			  | Int? (*nil*)			| 	   |
+| Header / Body | float                           | Double (*null*)			 				   					  | var 	   | NSNumber* (*nil*) 			  | Double? (*nil*)			| 	   |
+| Header Only   | fixed string(n)                 | String (*null*)          				   					  | var 	   | NSString* (*nil*) 			  | String? (*nil*)			| 	   |
+| Body Only     | list\<int\>                     | List\<Long\> (*new ArrayList\<Long\>*) 	   					  | var 	   | NSMutableArray* (*nil*) 	  | [Int]? (*nil*)			| 	   |
+| Body Only     | list\<float\>                   | List\<Double\> (*new ArrayList\<Double\>*) 					  | var 	   | NSMutableArray* (*nil*) 	  | [Double]? (*nil*)		| 	   |
+| Body Only     | list\<string\>                  | List\<String\> (*new ArrayList\<String\>*) 					  | var 	   | NSMutableArray* (*nil*) 	  | [String]? (*nil*)		| 	   |
+| Body Only     | map\<int\>                      | Map\<String, Long\> (*new LinkedHashMap\<String, Long\>*)     | var 	   | NSMutableDictionary* (*nil*) | [String:Int]? (*nil*)	| 	   |
+| Body Only     | map\<float\>                    | Map\<String, Double\> (*new LinkedHashMap\<String, Double\>*) | var 	   | NSMutableDictionary* (*nil*) | [String:Double]? (*nil*)| 	   |
+| Body Only     | map\<string\>                   | Map\<String, String\> (*new LinkedHashMap\<String, String\>*) | var 	   | NSMutableDictionary* (*nil*) | [String:String]? (*nil*)| 	   |
+| Body Only     | json                            | JSONObject (*null*) 										  | var 	   | NSMutableDictionary* (*nil*) | [String:Any]? (*nil*)	|encryption and verification will not be supported |
 
 <br/>
 
