@@ -1,7 +1,7 @@
 This is how to use the Shuttle library for iOS created on the Sentinel Log Definitions page.<br/>
 Shuttle for iOS offers Objective-C(`.h`, `.m`) / Swift(`.swift`) files. 
 
-> The Swift file will be contained in iOS Shuttle files which is built after June 26, 2019. Previously built versions only contain Objective-C files.
+> The Swift file will be contained in iOS Shuttle files which is built after June 25, 2019. Previously built versions only contain Objective-C files.
 
 ## How to use
 ### Objective-C
