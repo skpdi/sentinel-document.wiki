@@ -28,7 +28,7 @@ SampleSentinelShuttle *shuttle = [[SampleSentinelShuttle alloc] init];
 
 <br/>
 
-Use  the code below to transfer Shuttle that values are entered to **Rake iOS**. ( Refer to [Rake-iPhone API](https://github.com/skpdi/rake-document/wiki/2.-Rake-iPhone-(English)) ) 
+Use  the code below to transfer Shuttle that values are entered to **Rake iPhone**. ( Refer to [Rake-iPhone API](https://github.com/skpdi/rake-document/wiki/2.-Rake-iPhone-(English)) ) 
 
 ```objective-c
 [rake track:[shuttle toNSDictionary]];
@@ -60,7 +60,7 @@ shuttle.action_id("tap.my_card")
 shuttle.session_Id("AF0EF")
        .setBodyOfMain_card_list__tap_my_card__(serial_no: "2012-3XXX-XXXX-XXXX", card: nil, date: "MM/YY")
 ```
-Use  the code below to transfer Shuttle that values are entered to **Rake iOS**. ( Refer to [Rake-iPhone API](https://github.com/skpdi/rake-document/wiki/2.-Rake-iPhone-(English)) ) 
+Use  the code below to transfer Shuttle that values are entered to **Rake iPhone**. ( Refer to [Rake-iPhone API](https://github.com/skpdi/rake-document/wiki/2.-Rake-iPhone-(English)) ) 
 
 ```swift
 do {
