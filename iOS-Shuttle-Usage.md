@@ -4,7 +4,7 @@ Shuttle for iOS offers Objective-C(`.h`, `.m`) / Swift(`.swift`) files.
 > The Swift file will be contained in iOS Shuttle files which is built after June 25, 2019. Previously built versions only contain Objective-C files.
 
 ## How to use
-### Objective-C
+### Objective-C example
 We recommend using `.h`, `.m` format Shuttle files.
 ```objective-c
 // Create Shuttle Instance
@@ -38,7 +38,7 @@ Use  the code below to transfer Shuttle that values are entered to **Rake iPhone
 ```objective-c
 NSLog(@"%@",[shuttle toJSONString]);
 ```
-### Swift
+### Swift example
 We recommend using `.swift` format Shuttle file.
 ```swift
 // Create Shuttle Instance
