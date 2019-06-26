@@ -6,7 +6,7 @@ iOS용 Shuttle은 Objective-C(`.h`,`.m`) / Swift(`.swift`) 파일을 제공합�
 ## 사용법
 현재 개발중인 iOS 어플리케이션의 언어와 맞는 Shuttle 파일을 프로젝트에 추가한 후 다음과 같이 개발합니다.
 
-### Objective-C 환경에서 사용시
+### Objective-C
 `.h`, `.m` 형식의 Shuttle 파일을 사용할 것을 권장합니다.
 ```objective-c
 // Shuttle 인스턴스를 생성합니다.
