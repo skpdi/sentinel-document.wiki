@@ -3,7 +3,7 @@ Sentinel 로그정의서 페이지에서 생성한 Android용 Shuttle 라이브�
 Android용 Shuttle은 Java로 개발되었습니다.
 
 
-### 난독화 관련
+## 난독화 관련
 
 Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시** 제외해야 합니다. 
 
@@ -11,9 +11,11 @@ Android APK 난독화 시에는, Shuttle 을 난독화 대상에서 **반드시*
 -keep class com.skplanet.pdp.sentinel.shuttle.** { *; }
 ```
 
-### 사용법
+## 사용법
 Shuttle **jar** 파일을 클래스패스에 포함하고 아래처럼 사용할 수 있습니다.
 
+
+### Java 예제
 ```java
 // Shuttle 인스턴스를 생성합니다.
 SampleSentinelShuttle shuttle = new SampleSentinelShuttle();
