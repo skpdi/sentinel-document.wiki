@@ -52,7 +52,7 @@ let shuttle = SampleSentinelShuttle()
 // 기록해야 하는 컬럼과 같은 이름을 가진 setter 메소드를 이용할 수 있습니다.
 // 예를 들어 `page_id` 값을 기록해야 한다면 `page_id` 메소드를 이용하면 됩니다.
 shuttle.page_id("/main/card/list")
-shuttle.action_id("tap.my_card")
+       .action_id("tap.my_card")
 
 // 또는 setBodyOf 메소드를 이용하여 한번에 필요한 값을 셋팅할 수 있습니다.
 // setBodyOf 메소드는 필요한 컬럼들을 모두 파라미터로 넘겨야 하기 때문에, 실수로 누락할 일이 없습니다.
