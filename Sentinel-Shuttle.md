@@ -30,15 +30,15 @@ Shuttle 은 포맷만 담당하며, 전송을 위해서는 각 환경에 맞는 
 | Header / Body | Schema Type (= Hive Table Type) | Java Type (괄호 안은 기본값) 				   					  | Javascript | Objective-C 				  | Swift                   | Note |
 | ------------- | ------------------------------- | ------------------------------------------------------------- | ---------- | ---------------------------- | ----------------------- | ---- |
 | Header / Body | string                          | String (*null*) 		 				   					  | var 	   | NSString* (*nil*) 			  | String? (*nil*)			| 	   |
-| Header / Body | int                             | Long (*null*)			 				   					  | var 	   | NSNumber* (*nil*) 			  | Int? (*nil*)			| 	   |
-| Header / Body | float                           | Double (*null*)			 				   					  | var 	   | NSNumber* (*nil*) 			  | Double? (*nil*)			| 	   |
+| Header / Body | long                            | Long (*null*)			 				   					  | var 	   | NSNumber* (*nil*) 			  | Int? (*nil*)			| 	   |
+| Header / Body | double                          | Double (*null*)			 				   					  | var 	   | NSNumber* (*nil*) 			  | Double? (*nil*)			| 	   |
 | Header Only   | fixed string(n)                 | String (*null*)          				   					  | var 	   | NSString* (*nil*) 			  | String? (*nil*)			| 	   |
-| Body Only     | list\<int\>                     | List\<Long\> (*new ArrayList\<Long\>*) 	   					  | var 	   | NSMutableArray* (*nil*) 	  | [Int]? (*nil*)			| 	   |
-| Body Only     | list\<float\>                   | List\<Double\> (*new ArrayList\<Double\>*) 					  | var 	   | NSMutableArray* (*nil*) 	  | [Double]? (*nil*)		| 	   |
+| Body Only     | list\<long\>                    | List\<Long\> (*new ArrayList\<Long\>*) 	   					  | var 	   | NSMutableArray* (*nil*) 	  | [Int]? (*nil*)			| 	   |
+| Body Only     | list\<double\>                  | List\<Double\> (*new ArrayList\<Double\>*) 					  | var 	   | NSMutableArray* (*nil*) 	  | [Double]? (*nil*)		| 	   |
 | Body Only     | list\<string\>                  | List\<String\> (*new ArrayList\<String\>*) 					  | var 	   | NSMutableArray* (*nil*) 	  | [String]? (*nil*)		| 	   |
-| Body Only     | map\<int\>                      | Map\<String, Long\> (*new LinkedHashMap\<String, Long\>*)     | var 	   | NSMutableDictionary* (*nil*) | [String:Int]? (*nil*)	| 	   |
-| Body Only     | map\<float\>                    | Map\<String, Double\> (*new LinkedHashMap\<String, Double\>*) | var 	   | NSMutableDictionary* (*nil*) | [String:Double]? (*nil*)| 	   |
-| Body Only     | map\<string\>                   | Map\<String, String\> (*new LinkedHashMap\<String, String\>*) | var 	   | NSMutableDictionary* (*nil*) | [String:String]? (*nil*)| 	   |
+| Body Only     | map\<string,long\>              | Map\<String, Long\> (*new LinkedHashMap\<String, Long\>*)     | var 	   | NSMutableDictionary* (*nil*) | [String:Int]? (*nil*)	| 	   |
+| Body Only     | map\<string,double\>            | Map\<String, Double\> (*new LinkedHashMap\<String, Double\>*) | var 	   | NSMutableDictionary* (*nil*) | [String:Double]? (*nil*)| 	   |
+| Body Only     | map\<string,string\>            | Map\<String, String\> (*new LinkedHashMap\<String, String\>*) | var 	   | NSMutableDictionary* (*nil*) | [String:String]? (*nil*)| 	   |
 | Body Only     | json                            | JSONObject (*null*) 										  | var 	   | NSMutableDictionary* (*nil*) | [String:Any]? (*nil*)	|암호화 및 검증 지원 불가 |
 
 <br/>
@@ -79,6 +79,3 @@ Shuttle 은 포맷만 담당하며, 전송을 위해서는 각 환경에 맞는 
 - [Sentinel Shuttle Maintainer Guide](http://wiki.skplanet.com/display/DIT/Sentinel+Shuttle+Maintainer+Guide)
 - [Sentinel Shuttle에서 사용 가능한 타입,예약어,코드](http://wiki.skplanet.com/pages/viewpage.action?pageId=73792210)
 - [Server 용 Shuttle 사용법 - 암호화 의존성 추가](http://wiki.skplanet.com/pages/viewpage.action?pageId=73762456)
-
-
-
