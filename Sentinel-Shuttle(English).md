@@ -9,7 +9,7 @@ Please refer to the links added to the list below for environment-specific usage
   - [iOS](https://github.com/skpdi/sentinel-document/wiki/iOS-Shuttle-Usage) (use with Rake iOS)
   - [Javascript](https://github.com/skpdi/sentinel-document/wiki/Javascript-Shuttle-Usage) (use with Rake Javascript)
 - Server용 Shuttle
-  - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-Usage) (use with RakeAPI, LogAgent, Direct-Kafka)
+  - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-Usage) (use with RakeKafka, LogAgent, Direct-Kafka)
 
 ## Effect
 - It can prevent field name error. (IDE auto-fill)
