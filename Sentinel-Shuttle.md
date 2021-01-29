@@ -10,7 +10,7 @@ Shuttle 은 포맷만 담당하며, 전송을 위해서는 각 환경에 맞는 
   - [iOS](https://github.com/skpdi/sentinel-document/wiki/iOS-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95) (Rake iOS와 사용)
   - [Javascript](https://github.com/skpdi/sentinel-document/wiki/Javascript-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95) (Rake Javascript와 사용)
 - Server용 Shuttle
-  - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95) (RakeAPI, LogAgent, Direct-Kafka와 사용)
+  - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95) (RakeKafka, LogAgent, Direct-Kafka와 사용)
 
 ## 효과
 - 필드 이름 오타를 방지할 수 있습니다. (IDE 자동완성)
