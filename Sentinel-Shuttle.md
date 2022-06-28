@@ -20,10 +20,19 @@ Shuttle 은 포맷만 담당하며, 전송을 위해서는 각 환경에 맞는 
 - 로그버전 형식 : #define시트내의 #version : shuttle version : schema version (공백없이 ":"로 concat)
 - 로그 형식(JSON/TSV) 자동 생성
 
-## 주의사항 - Client Shuttle 과 Server Shuttle 차이
+## 주의사항 1. Client Shuttle 과 Server Shuttle 차이
 - Shuttle 은 스레드 세이프 하지 **않습니다**. 멀티 스레드 이슈가 있는 위치에서는 (e.g *Controller*) 매번 생성하거나, 무거울 경우 [ThreadLocal](https://docs.oracle.com/javase/7/docs/api/java/lang/ThreadLocal.html), Spring scope 등을 이용해주세요.
 - Client 용 Shuttle 은 Android, iOS, Javascript 버전을 지원하며, 의존성이 없습니다.
 - Server 용 Shuttle 은 Java 버전만 제공합니다. 의존성도 있으며, Shuttle.toString 을 사용해서 로깅합니다. (*toJSONObject* 가 아닙니다)
+
+## 주의사항 2. Shuttle을 두 개 이상 사용시 (서비스에서 사용하는 Sentinel 로그정의서가 2개 이상인 경우) 
+- 해당 경우 Rake 인스턴스와 Shuttle의 맵핑 관계가 올바른지 확인해 주시기 바랍니다.
+```
+로그정의서A의 로그 수집용 Rake 인스턴스 - 로그정의서A에서 생성한 Shuttle 사용 
+로그정의서B의 로그 수집용 Rake 인스턴스 - 로그정의서B에서 생성한 Shuttle 사용
+```
+- 원래 수집하고자 하는 채널(Sentinel 로그정의서)에서 생성된 Shuttle이 아닌 다른 채널에서 생성된 Shuttle을 사용할 경우, 로그 입수가 정상적으로 되지 않습니다.
+
 
 ## Schema Type - Shuttle Type
 
