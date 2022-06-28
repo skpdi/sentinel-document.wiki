@@ -5,3 +5,10 @@
     - [Javascript](https://github.com/skpdi/sentinel-document/wiki/Javascript-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
   - Server 버전 사용법
     - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-%EC%82%AC%EC%9A%A9%EB%B2%95)
+- [Sentinel Shuttle(English)](https://github.com/skpdi/sentinel-document/wiki/Sentinel-Shuttle)
+  - Client Version Usage
+    - [Android](https://github.com/skpdi/sentinel-document/wiki/Android-Shuttle-Usage)
+    - [iOS](https://github.com/skpdi/sentinel-document/wiki/iOS-Shuttle-Usage)
+    - [Javascript](https://github.com/skpdi/sentinel-document/wiki/Javascript-Shuttle-Usage)
+  - Server Version Usage
+    - [Java](https://github.com/skpdi/sentinel-document/wiki/Java-Server-Shuttle-Usage)
