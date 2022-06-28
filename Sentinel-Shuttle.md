@@ -25,7 +25,7 @@ Shuttle 은 포맷만 담당하며, 전송을 위해서는 각 환경에 맞는 
 - Client 용 Shuttle 은 Android, iOS, Javascript 버전을 지원하며, 의존성이 없습니다.
 - Server 용 Shuttle 은 Java 버전만 제공합니다. 의존성도 있으며, Shuttle.toString 을 사용해서 로깅합니다. (*toJSONObject* 가 아닙니다)
 
-## 주의사항 2. Shuttle을 두 개 이상 사용시 (서비스에서 사용하는 Sentinel 로그정의서가 2개 이상인 경우) 
+## 주의사항 2. Shuttle을 두 개 이상 사용시 <br/>(서비스에서 사용하는 Sentinel 로그정의서가 2개 이상인 경우) 
 - 해당 경우 Rake 인스턴스와 Shuttle의 맵핑 관계가 올바른지 확인해 주시기 바랍니다.
 ```
 로그정의서A의 로그 수집용 Rake 인스턴스 - 로그정의서A에서 생성한 Shuttle 사용 
