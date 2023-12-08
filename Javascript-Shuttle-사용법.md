@@ -1,4 +1,4 @@
-Sentinel 로그정의서 페이지에서 생성한 iOS용 Shuttle 라이브러리 사용법 입니다.
+Sentinel 로그정의서 페이지에서 생성한 JS용 Shuttle 라이브러리 사용법 입니다.
 
 ### 사용법
 Shuttle은 <\script\> 로딩이 끝난 후 다음과 같이 사용합니다.
